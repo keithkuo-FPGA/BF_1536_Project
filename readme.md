@@ -1,4 +1,4 @@
-# LED Matrix Control System (32x32)
+# Main Control System 6 QSPI
 
 ## Description
 
