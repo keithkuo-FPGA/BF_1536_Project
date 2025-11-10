@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BaliProject version="3.2" title="project" device="LCMXO3LF-6900C-5BG256C" default_implementation="impl1">
+    <Options/>
+    <Implementation title="impl1" dir="impl1" description="impl1" synthesis="synplify" default_strategy="Strategy1">
+        <Options def_top="spi_master_top">
+            <Option name="include path" value="../RTL/define"/>
+            <Option name="top" value="system_top"/>
+        </Options>
+        <Source name="../RTL/system_top.v" type="Verilog" type_short="Verilog">
+            <Options top_module="system_top"/>
+        </Source>
+        <Source name="../RTL/spi_slave_top.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../RTL/dp_bram_256x32.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../SIM/tb_spi_slave.v" type="Verilog" type_short="Verilog" syn_sim="SimOnly">
+            <Options/>
+        </Source>
+        <Source name="../SIM/spi_master_top.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../SIM/spi_bit_engine.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../LatticeIP/pll/pll.ipx" type="IPX_Module" type_short="IPX">
+            <Options/>
+        </Source>
+        <Source name="../RTL/qspi_bram_streaming_master.v" type="Verilog" type_short="Verilog">
+            <Options/>
+        </Source>
+        <Source name="../SIM/spi_slave_v2.v" type="Verilog" type_short="Verilog" syn_sim="SimOnly">
+            <Options/>
+        </Source>
+        <Source name="debugspi.rvl" type="Reveal" type_short="Reveal" excluded="TRUE">
+            <Options/>
+        </Source>
+        <Source name="project.lpf" type="Logic Preference" type_short="LPF">
+            <Options/>
+        </Source>
+        <Source name="RA1.rva" type="Reveal Analyzer Project File" type_short="RVA">
+            <Options/>
+        </Source>
+        <Source name="sim/sim.spf" type="Simulation Project File" type_short="SPF">
+            <Options/>
+        </Source>
+    </Implementation>
+    <Strategy name="Strategy1" file="project1.sty"/>
+</BaliProject>

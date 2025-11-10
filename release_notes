@@ -1,0 +1,56 @@
+RIS Processor [] release notes
+
+Keith Kuo - keith_kuo@tmytek.com
+Date: 10/11/2025
+
+Lattice Diamond 3.13.0.56.2
+Target Devices: LCMXO3LF-6900C
+
+Description: 
+
+Hierarchy: + system_top (system_top.v)
+           |- spi_slave_engine (spi_slave_engine.v)
+           |- dp_bram_256x32 (dp_bram_256x32.v)
+           |- qspi_bram_streaming_master (qspi_bram_streaming_master.v)
+
+           
+Testbench: 
+
+Constraints: 
+             system_top.sdc
+             
+
+Company_ID:
+0 - Unknown
+1 - TMYTEK
+
+Model_ID:
+0 - Unknown
+1 - 
+
+Board_ID:
+0 - Unknown
+1 - 
+
+Hardware_ID:
+0 - Unknown
+1 - First edition
+
+Major : 
+    State machine modify
+    New BFIC driver supported
+Minor :
+    New feature for specific BFIC
+    New SCPI command add 
+    New functionality
+    New control interface enable(ex. GPIO ctrl level shifter power)
+Patch : 
+    bug fix only
+    Function contents modification only
+Pre-Release : 
+    0 :  Formal Release
+    Others : pre-release
+
+
+Revision: (MAX = Major.Minor.Patch.Pre-Release)
+0.0.0.0001 - Initial release

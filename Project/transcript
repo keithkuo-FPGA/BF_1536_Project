@@ -1,0 +1,130 @@
+# Reading pref.tcl
+# do {C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/Project/sim/sim.mdo}
+# Loading project sim
+# Model Technology ModelSim - Lattice FPGA Edition vlog 2023.3 Compiler 2023.07 Jul 18 2023
+# Start time: 15:13:32 on Nov 10,2025
+# vlog -reportprogress 300 "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL/define" "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/SIM" -work work C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/SIM/spi_slave_v2.v 
+# -- Compiling module spi_slave_v2
+# 
+# Top level modules:
+# 	spi_slave_v2
+# End time: 15:13:32 on Nov 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Lattice FPGA Edition vlog 2023.3 Compiler 2023.07 Jul 18 2023
+# Start time: 15:13:32 on Nov 10,2025
+# vlog -reportprogress 300 "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL/define" "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/SIM" -work work C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/SIM/spi_bit_engine.v 
+# -- Compiling module spi_bit_engine_sim
+# 
+# Top level modules:
+# 	spi_bit_engine_sim
+# End time: 15:13:32 on Nov 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Lattice FPGA Edition vlog 2023.3 Compiler 2023.07 Jul 18 2023
+# Start time: 15:13:32 on Nov 10,2025
+# vlog -reportprogress 300 "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL/define" "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/SIM" -work work C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/SIM/spi_master_top.v 
+# -- Compiling module spi_master_top
+# 
+# Top level modules:
+# 	spi_master_top
+# End time: 15:13:32 on Nov 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Lattice FPGA Edition vlog 2023.3 Compiler 2023.07 Jul 18 2023
+# Start time: 15:13:32 on Nov 10,2025
+# vlog -reportprogress 300 "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL/define" "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL" -work work C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL/qspi_bram_streaming_master.v 
+# -- Compiling module qspi_bram_streaming_master
+# 
+# Top level modules:
+# 	qspi_bram_streaming_master
+# End time: 15:13:32 on Nov 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Lattice FPGA Edition vlog 2023.3 Compiler 2023.07 Jul 18 2023
+# Start time: 15:13:32 on Nov 10,2025
+# vlog -reportprogress 300 "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL/define" "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL" -work work C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL/spi_slave_top.v 
+# -- Compiling module spi_slave_minimal
+# 
+# Top level modules:
+# 	spi_slave_minimal
+# End time: 15:13:32 on Nov 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Lattice FPGA Edition vlog 2023.3 Compiler 2023.07 Jul 18 2023
+# Start time: 15:13:32 on Nov 10,2025
+# vlog -reportprogress 300 "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL/define" "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL" -work work C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL/dp_bram_256x32.v 
+# -- Compiling module dp_bram_256x32
+# 
+# Top level modules:
+# 	dp_bram_256x32
+# End time: 15:13:32 on Nov 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Lattice FPGA Edition vlog 2023.3 Compiler 2023.07 Jul 18 2023
+# Start time: 15:13:33 on Nov 10,2025
+# vlog -reportprogress 300 "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL/define" "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/LatticeIP/pll" -work work C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/LatticeIP/pll/pll.v 
+# -- Compiling module pll
+# 
+# Top level modules:
+# 	pll
+# End time: 15:13:33 on Nov 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Lattice FPGA Edition vlog 2023.3 Compiler 2023.07 Jul 18 2023
+# Start time: 15:13:33 on Nov 10,2025
+# vlog -reportprogress 300 "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL/define" "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL" -work work C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL/system_top.v 
+# -- Compiling module system_top
+# 
+# Top level modules:
+# 	system_top
+# End time: 15:13:33 on Nov 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Model Technology ModelSim - Lattice FPGA Edition vlog 2023.3 Compiler 2023.07 Jul 18 2023
+# Start time: 15:13:33 on Nov 10,2025
+# vlog -reportprogress 300 "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/RTL/define" "+incdir+C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/SIM" -work work C:/Keith/FPGA/TMY/1536/BF_1536_MProject_5_2/SIM/tb_spi_slave.v 
+# -- Compiling module tb_system_top_v2
+# 
+# Top level modules:
+# 	tb_system_top_v2
+# End time: 15:13:33 on Nov 10,2025, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -L work -L pmi_work -L ovi_machxo3l tb_system_top_v2 
+# Start time: 15:13:33 on Nov 10,2025
+# //  ModelSim - Lattice FPGA Edition 2023.3 Jul 18 2023
+# //
+# //  Copyright 1991-2023 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  ModelSim - Lattice FPGA Edition and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading work.tb_system_top_v2
+# Loading ovi_machxo3l.GSR
+# Loading ovi_machxo3l.PUR
+# Loading work.system_top
+# Loading work.pll
+# Loading ovi_machxo3l.VLO
+# Loading ovi_machxo3l.EHXPLLJ
+# Loading ovi_machxo3l.OSCH
+# Loading work.dp_bram_256x32
+# Loading work.spi_slave_minimal
+# Loading work.qspi_bram_streaming_master
+# Loading work.spi_master_top
+# Loading work.spi_bit_engine_sim
+# Loading work.spi_slave_v2
+# GetModuleFileName: 找不到指定的模組。
+# 
+# 
+# .main_pane.wave.interior.cs.body.pw.wf
+run -all
+# [25023500000] System Ready - Starting Tests
+# 
+# ========================================
+#   System Top Complete Test (V2)
+# ========================================
+# 
+# 
+# --- Test 2: First Pattern Write ---
+# [25023500000]    WRITE_PATTERN: SPI WRITE bank=1 addr=0x00 len=128
+# [27115000000]    WRITE_PATTERN: SPI WRITE Done
+# End time: 15:15:08 on Nov 10,2025, Elapsed time: 0:01:35
+# Errors: 0, Warnings: 12
